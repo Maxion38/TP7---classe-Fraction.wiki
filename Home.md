@@ -1,3 +1,4 @@
 # Voici le wiki du TP7 sur la classe Fraction.
+Pour voir la spécification de la classe Fraction [cliquez ici](https://github.com/Maxion38/TP7---classe-Fraction/blob/main/documentation.txt)
 Pour voir l'implémentation de la classe Fraction [cliquez ici](https://github.com/Maxion38/TP7---classe-Fraction/blob/main/main.py)
   
