@@ -3,4 +3,4 @@ Pour voir la spécification de la classe Fraction [cliquez ici](https://github.c
 Pour voir la spécification de la classe Fraction dans un format html [cliquez ici](https://github.com/Maxion38/TP7---classe-Fraction/wiki/Documentation-html)<br>
 Pour voir l'implémentation de la classe Fraction [cliquez ici](https://github.com/Maxion38/TP7---classe-Fraction/blob/main/tp7.py)<br>
 Pour voir le code main qui démontre l'utilisation de la classe [cliquez ici](https://github.com/Maxion38/TP7---classe-Fraction/blob/main/main.py)<br>
-Pour voir la vidéo explicative [cliquez ici]()
+Pour voir la vidéo explicative [cliquez ici](https://clipchamp.com/watch/pQDdF4fgoFQ)
